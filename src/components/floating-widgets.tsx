@@ -17,7 +17,7 @@ const VOUCHER_CODE = "SONGLANH";
 const VOUCHER_DISCOUNT = 5000;
 const SHIPPING_FEE = 30000;
 const APPS_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbxPJagkaTKGJ2w2uc7QKh9wh1JVCQ5pt6wm4hXZegpMHHkz2ZKTdTYoAROCYrG3BZ4/exec";
+  "https://script.google.com/macros/s/AKfycbzaSV0RMVIZIlPIjHkKYdM-5Ejb9fnBZnWcZEIBefpOsDi2A_BaEqiznHTot3CwMPNz/exec";
 const VOUCHER_STORAGE_KEY = "sadu-voucher-songlanh-claimed";
 const VOUCHER_UNLOCK_EVENT = "sadu:voucher-unlocked";
 const ZALO_HINT_DISMISSED_KEY = "sadu-zalo-checkout-hint-dismissed";
